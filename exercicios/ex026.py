@@ -1,0 +1,7 @@
+frase = str(input('Digite uma palavra ou frase curta qualquer: '))
+frase = frase.strip()
+totalx = frase.count('a')
+primx = frase.find('a')
+segnx = frase.rfind('a')
+print ('A letra "a" aparece {} vezes na sua frase.'.format(totalx))
+print ('A letra "a" aparece pela primeira vez na posição {}, e a ultima vez na posição {}.'.format(primx + 1, segnx + 1))

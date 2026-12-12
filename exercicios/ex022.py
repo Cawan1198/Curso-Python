@@ -1,0 +1,8 @@
+nome = str(input('Qual o seu nome completo? '))
+print ('Seu nome em letras maiúsculas -> {}.'.format(nome.upper()))
+print ('Seu nome em letras minúsculas -> {}'.format(nome.lower()))
+print ('O seu nome tem {} caracteres contando os espaços.'.format(len(nome)))
+nome1 = nome.replace(' ','')
+print ('O seu nome tem {} caracteres sem os espaços.'.format(len(nome1)))
+nome2 = nome.split()
+print ('{} tem {} letras.'.format(nome2[0], len(nome2[0])))

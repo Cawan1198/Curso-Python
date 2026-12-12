@@ -1,0 +1,5 @@
+nome = str(input('Qual o seu nome? '))
+nome = nome.strip()
+nome = nome.title()
+print ('Você tem "Silva" no nome? ')
+print ('Silva' in nome)

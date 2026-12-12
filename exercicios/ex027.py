@@ -1,0 +1,6 @@
+nome = str(input('Qual o seu nome? '))
+nome = nome.strip()
+nome = nome.title()
+nome = nome.split()
+print ('Primeiro nome: {}'.format(nome[0]))
+print ('Último nome: {}'.format(nome[-1]))

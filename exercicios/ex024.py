@@ -1,0 +1,6 @@
+cidade = str(input('Qual o nome da sua cidade? '))
+cidade = cidade.strip()
+cidade = cidade.title()
+print ('O nome da sua cidade começa com "Santo"?')
+cidade = cidade.split()
+print ('Santo' in cidade[0])
