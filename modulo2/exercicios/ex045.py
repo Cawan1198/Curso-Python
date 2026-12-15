@@ -4,7 +4,7 @@ jk = ['pedra', 'papel', 'tesoura']
 print('''[ pedra ]
 [ papel ]
 [ tesoura ]''')
-jogador = str(input('Faça a sua escolha: '))
+jogador = str(input('Faça a sua escolha: ')).strip().lower()
 computador = choice(jk)
 print('3')
 sleep(0.5)
